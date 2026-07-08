@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isik Kacakcisi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hud" aria-label="Oyun bilgileri">
+        <div>
+          <span class="label">Skor</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Isik</span>
+          <div class="light-meter" aria-hidden="true">
+            <span id="lightFill"></span>
+          </div>
+        </div>
+        <div>
+          <span class="label">Parlama</span>
+          <strong id="flashStatus">Hazir</strong>
+        </div>
+        <div>
+          <span class="label">Rekor</span>
+          <strong id="bestScore">0</strong>
+        </div>
+      </section>
+
+      <canvas id="gameCanvas" width="960" height="640" aria-label="Isik Kacakcisi oyun alani"></canvas>
+
+      <section id="overlay" class="overlay">
+        <div class="title-block">
+          <p class="kicker">Karanlik sehirde</p>
+          <h1>Isik Kacakcisi</h1>
+          <p id="overlayText">Golge parcalarindan kac, isik kristallerini topla ve sehri geri aydinlat.</p>
+        </div>
+        <button id="startButton" type="button">Oyuna Basla</button>
+        <p class="controls">Ok tuslari veya A/D ile hareket et. Bosluk ile parlama yap. Mobilde cift dokun.</p>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
